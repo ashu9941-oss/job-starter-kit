@@ -52,13 +52,27 @@ details p{margin:8px 0 0;color:var(--mute)}
 .contact{max-width:520px;margin:0 auto;text-align:center}
 .contact .mail{display:inline-block;font-size:clamp(17px,4.5vw,22px);font-weight:800;color:var(--pri);word-break:break-all;margin:10px 0 18px}
 footer{background:#0f172a;color:#cbd5e1;padding:30px 0;font-size:14px;text-align:center}
+.stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;text-align:center;font-size:13px;color:var(--mute)}
+.stats b{display:block;font-size:26px;color:var(--pri);line-height:1.2}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.sm .tg{display:inline-block;background:var(--pri);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 12px;margin-bottom:8px}
+.sm h3{font-size:16px}.sm small{color:var(--mute);font-weight:500}
+.lb{font-size:11px!important;font-weight:800;letter-spacing:.08em;color:var(--pri)!important;margin:10px 0 2px!important}
+.eg{background:rgba(34,197,94,.12);border-left:4px solid #22c55e;padding:8px 12px!important;border-radius:8px}
+.em{background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--mute);white-space:pre-line}
+.sm table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+.sm td,.sm th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.sm ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:14px}
+.toc{columns:2 260px;list-style:none;padding:0;margin:0;font-size:14px;color:var(--mute)}
+.toc li{padding:3px 0}.toc b{color:var(--ink)}
 footer .fl{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
 </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a href="#home" class="logo">Job<span>Starter</span>Kit</a>
-  <div class="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#how">कैसे काम करता है</a><a href="#pricing">कीमत</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#samples">Sample देखें</a><a href="#how">कैसे काम करता है</a><a href="#pricing">कीमत</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
 </nav></div></header>
 
 <main>
@@ -84,11 +98,85 @@ footer .fl{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bo
   <h2>Kit में आपको क्या मिलेगा?</h2>
   <p class="sub">नौकरी की तैयारी के लिए ज़रूरी चारों चीज़ें, एक साथ।</p>
   <div class="grid">
-    <div class="card"><div class="ic">📄</div><h3>Resume Templates</h3><p>प्रोफ़ेशनल, साफ़-सुथरे और आसानी से एडिट होने वाले Resume Templates।</p></div>
-    <div class="card"><div class="ic">🎤</div><h3>Interview Questions</h3><p>आम तौर पर पूछे जाने वाले Interview सवाल, ताकि आप पहले से तैयार रहें।</p></div>
-    <div class="card"><div class="ic">📝</div><h3>Job Application Guide</h3><p>सही तरीके से Job Apply करने की स्टेप-बाय-स्टेप गाइड।</p></div>
-    <div class="card"><div class="ic">🚀</div><h3>Career Preparation Resources</h3><p>करियर की तैयारी को मज़बूत बनाने वाले उपयोगी रिसोर्सेज़।</p></div>
+    <div class="card"><div class="ic">📄</div><h3>Resume Templates</h3><p>10 ATS-फ्रेंडली Resume Templates, भरा हुआ नमूना, एक्शन वर्ब्स और रोल-वाइज़ की-वर्ड्स।</p></div>
+    <div class="card"><div class="ic">🎤</div><h3>Interview Questions</h3><p>102 Interview Questions हिंदी + English में, जवाब के फ्रेमवर्क और रोल-वाइज़ सवालों के साथ।</p></div>
+    <div class="card"><div class="ic">📝</div><h3>Job Application Guide</h3><p>15 ईमेल/WhatsApp स्क्रिप्ट्स, कवर लेटर, LinkedIn गाइड और 30 दिन का जॉब सर्च प्लान।</p></div>
+    <div class="card"><div class="ic">🚀</div><h3>Career Preparation Resources</h3><p>Scam Alerts, Offer और CTC गाइड, 18 AI Prompts और प्रिंट करने लायक शीट्स।</p></div>
   </div>
+</div></section>
+
+<section id="samples"><div class="wrap">
+  <h2>अंदर की झलक: Free Sample 👀</h2>
+  <p class="sub">खरीदने से पहले देखिए कि Kit में असल में क्या है। ये असली Kit के कुछ पन्नों की झलक है।</p>
+  <div class="stats"><div><b>49</b>पेज</div><div><b>102</b>Interview Q</div><div><b>10</b>Resume Templates</div><div><b>15</b>ईमेल/मैसेज स्क्रिप्ट्स</div><div><b>18</b>AI Prompts</div></div>
+  <div class="sgrid">
+
+  <div class="card sm"><span class="tg">🎤 Interview Question #01</span>
+    <h3>Tell me about yourself. <small>अपने बारे में बताइए।</small></h3>
+    <p class="lb">FRAMEWORK</p>
+    <p>Present – Past – Future in 30-45 seconds: I am a [course/degree] student/graduate with an interest in [field]. Through [project/course/activity], I developed [relevant skills]. I am now looking for an entry-level opportunity where I can learn and contribute.</p>
+    <p class="lb">EXAMPLE (काल्पनिक उम्मीदवार)</p>
+    <p class="eg">I am Riya Sharma, a BBA graduate from Pune. At my college fest helpdesk I handled 150+ visitor queries with a team of six. That showed me I enjoy solving people's problems calmly. I am now looking for an entry-level customer support role where I can learn the process and contribute reliably.</p>
+  </div>
+
+  <div class="card sm"><span class="tg">📄 Resume Bullet Formula</span>
+    <h3>कमज़ोर बनाम मज़बूत बुलेट पॉइंट</h3>
+    <p>Action verb + क्या किया + टूल/तरीका + नतीजा</p>
+    <table><tr><th>Weak</th><th>Stronger</th></tr>
+    <tr><td>Made a project on survey</td><td>Surveyed 60 students, analysed results in Excel and presented 3 recommendations to faculty</td></tr>
+    <tr><td>Good at communication</td><td>Presented my final-year project to a 40-student audience and answered questions in English and Hindi</td></tr>
+    <tr><td>Knows MS Excel</td><td>Used VLOOKUP, filters and pivot tables to clean a 500-row dataset in my project</td></tr></table>
+  </div>
+
+  <div class="card sm"><span class="tg">✉️ Email Script A</span>
+    <h3>Fresher role के लिए Apply करना</h3>
+    <div class="em">Subject: Application for [Job Title] - [Your Name]
+
+Dear [Hiring Manager/Recruitment Team],
+
+I am writing to apply for the [Job Title] position at [Company]. I am a [course/degree] [student/recent graduate] and have developed skills in [relevant skills] through [project/coursework/internship].
+
+Please find my resume attached for your consideration. I would welcome the opportunity to discuss how I can contribute and learn in this role.
+
+Regards,
+[Full Name]</div>
+  </div>
+
+  <div class="card sm"><span class="tg">🎧 Role-wise Question</span>
+    <h3>Customer Support / BPO</h3>
+    <p><b>Q:</b> A customer is shouting about a delayed refund. What do you do?</p>
+    <p class="lb">STRONG APPROACH</p>
+    <p>Use LAST: Listen fully, Apologise for the experience, Solve (check status, give a realistic timeline), Thank them. Do not argue or blame.</p>
+  </div>
+
+  <div class="card sm"><span class="tg">🚨 Scam Alert</span>
+    <h3>धोखाधड़ी के संकेत पहचानें</h3>
+    <ul><li>नौकरी, ID card, training या laptop के नाम पर पैसे माँगना</li><li>बिना इंटरव्यू के ऑफर या सिंपल काम के लिए बहुत ज़्यादा सैलरी</li><li>OTP, UPI PIN या screen access माँगना</li><li>“Like videos / rate products and earn” जैसे task-based जॉब</li></ul>
+    <p class="lb">साथ में: कंपनी कैसे verify करें और धोखा हो जाए तो क्या करें</p>
+  </div>
+
+  <div class="card sm"><span class="tg">📅 7-Day Quick Start</span>
+    <h3>पहले हफ़्ते की योजना</h3>
+    <table><tr><td><b>Day 1</b></td><td>अपना टारगेट रोल चुनें</td></tr>
+    <tr><td><b>Day 2</b></td><td>Template चुनकर रेज़्यूमे बनाएं, PDF export करें</td></tr>
+    <tr><td><b>Day 3</b></td><td>ईमेल और LinkedIn प्रोफ़ाइल तैयार करें</td></tr>
+    <tr><td><b>Day 4</b></td><td>“Tell me about yourself” बोलकर रिकॉर्ड करें</td></tr>
+    <tr><td colspan="2">… Day 5 से Day 7 और उसके बाद का रूटीन Kit में</td></tr></table>
+  </div>
+
+  <div class="card sm"><span class="tg">🤖 AI Prompt #12</span>
+    <h3>Score my answer</h3>
+    <div class="em">Here is the interview question: [question]. Here is my answer: [answer]. Score it out of 10 for clarity, relevance, specific example and confidence. Give 3 improvements and a better version using only my facts.</div>
+  </div>
+
+  <div class="card sm"><span class="tg">📚 अंदर क्या-क्या है</span>
+    <h3>पूरी Kit के 8 भाग</h3>
+    <ul class="toc"><li><b>Part 1</b> Resume और 10 Templates</li><li><b>Part 2</b> 102 Interview Questions</li><li><b>Part 3</b> Emails और Scripts</li><li><b>Part 4</b> Cover Letter और LinkedIn</li><li><b>Part 5</b> Job Search और 30-Day Plan</li><li><b>Part 6</b> Offer, CTC और Joining</li><li><b>Part 7</b> AI Prompt Pack</li><li><b>Part 8</b> Printable Sheets और Glossary</li></ul>
+  </div>
+
+  </div>
+  <p class="sub" style="margin-top:22px;font-size:13px">नमूनों में दिए गए नाम (जैसे Riya Sharma) काल्पनिक हैं। पूरी Kit में इससे कहीं ज़्यादा सामग्री है।</p>
+  <div style="text-align:center"><a class="btn" href="https://pages.razorpay.com/pl_UAiiCTpM4lC7l9/view" target="_blank" rel="noopener">पूरी Kit पाएं – सिर्फ ₹199 🛒</a></div>
 </div></section>
 
 <section id="how"><div class="wrap">
@@ -145,7 +233,7 @@ footer .fl{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bo
 </main>
 
 <footer><div class="wrap">
-  <div class="fl"><a href="#home">Home</a><a href="#features">Features</a><a href="#pricing">कीमत</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+  <div class="fl"><a href="#home">Home</a><a href="#features">Features</a><a href="#samples">Sample</a><a href="#pricing">कीमत</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
   <div>© 2026 Job Starter Kit. सर्वाधिकार सुरक्षित।</div>
   <div style="margin-top:6px;opacity:.7">यह एक डिजिटल प्रोडक्ट है। नौकरी की गारंटी नहीं दी जाती, यह सिर्फ़ तैयारी में मदद के लिए है।</div>
 </div></footer>
